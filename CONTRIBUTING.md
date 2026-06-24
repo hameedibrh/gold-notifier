@@ -7,7 +7,7 @@ Thank you for your interest in contributing!
 1. Fork the repository
 2. Clone your fork:
    ```bash
-   git clone https://github.com/your-username/gold-notifier.git
+   git clone https://github.com/hameedibrh/gold-notifier.git
    cd gold-notifier
    ```
 3. Create a virtual environment:

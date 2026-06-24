@@ -46,7 +46,7 @@ A Telegram bot that delivers real-time gold prices from 30+ countries, supports 
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/your-username/gold-notifier.git
+git clone https://github.com/hameedibrh/gold-notifier.git
 cd gold-notifier
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate

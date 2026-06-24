@@ -780,7 +780,7 @@ async def about_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"Track, analyze, and get notified.\n\n"
         f"\U0001f4ca Users: {total} | Subscribers: {subs}\n\n"
         f"\U0001f30d Open Source\n"
-        f"github.com/your-username/gold-notifier\n\n"
+        f"github.com/hameedibrh/gold-notifier\n\n"
         f"Data: GoldAPI.io + Open Exchange Rates",
         parse_mode="Markdown",
     )
